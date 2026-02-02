@@ -1,0 +1,35 @@
+# Environment Variables
+.env
+
+# Virtual Environment
+venv/
+bin/
+include/
+lib/
+share/
+pyvenv.cfg
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Local Config & Outputs
+config.json
+temp/
+output/
+voices/
+
+# Massive Toolchains / Sub-projects
+ffmpeg/
+ffmpeg_final/
+ffmpeg_fix.zip
+stable-diffusion-webui/
+
+# OS Specific
+.DS_Store
+Thumbs.db
+
+# IDEs
+.vscode/
+.idea/
